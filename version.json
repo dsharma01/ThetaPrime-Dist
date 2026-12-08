@@ -1,7 +1,7 @@
 {
-  "version": "0.50.6",
-  "released": "2026-11-30",
-  "download_url": "https://github.com/dsharma01/ThetaPrime-Dist/releases/download/v0.50.6/ThetaPrime-0.50.6-setup.exe",
-  "release_notes": "**Failed-entry alerts name the risk.** If a leg may be open and unhedged, the alert gives the leg, its quantity and the broker's reason. A reminder repeats on monitor checks, at most every 10 minutes, until it is resolved. **A half-placed entry is now closed automatically.** If the broker clearly refuses a leg (margin, or a contract it won't trade), ThetaPrime cancels the legs already placed, or closes what filled **with a real order, without asking**. Long legs are kept if only a short was refused. After a margin refusal that needed a leg closed, the strategy doesn't try again that day. If the failure is unclear (for example a timeout), no closing order is placed and you are alerted. **The cost of a rolled-back entry is booked.** It shows in Performance as `ENTRY_ROLLBACK` and counts towards the daily loss limit. **Scheduled runs follow the NSE holiday calendar.** They used Bucharest's exchange calendar, so runs were skipped on Romanian holidays such as 30 November and 1 December. **A failed entry no longer shows \"No open position\" while a leg may be open.** Trade Status lists and prices those legs, and Mark Exited works on them. **Failed rollback closes are retried**, and an order whose cancel can't be confirmed is flagged instead of treated as closed. **Reconcile no longer fails because of a disabled broker** used only by an archived strategy with nothing open.",
-  "min_supported": "0.50.6"
+  "version": "0.52.0",
+  "released": "2026-12-08",
+  "download_url": "https://github.com/dsharma01/ThetaPrime-Dist/releases/download/v0.52.0/ThetaPrime-0.52.0-setup.exe",
+  "release_notes": "**One place to configure a strategy: the Composer.** The dashboard's \u22ee \u2192 Config modal is gone; \u22ee \u2192 *Configure in Composer* opens everything. Lots is now editable in the Composer, next to Min capital, and a new **Run settings** row (Monitor interval, Exit confirm) sits under Min capital. **Save strategy** saves them all, asking first if a running position engine would restart. The multi-sim results page's \u2699 Config button now opens the Composer too.",
+  "min_supported": "0.52.0"
 }
