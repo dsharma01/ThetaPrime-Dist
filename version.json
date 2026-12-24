@@ -1,7 +1,7 @@
 {
-  "version": "0.52.0",
-  "released": "2026-12-08",
-  "download_url": "https://github.com/dsharma01/ThetaPrime-Dist/releases/download/v0.52.0/ThetaPrime-0.52.0-setup.exe",
-  "release_notes": "**One place to configure a strategy: the Composer.** The dashboard's \u22ee \u2192 Config modal is gone; \u22ee \u2192 *Configure in Composer* opens everything. Lots is now editable in the Composer, next to Min capital, and a new **Run settings** row (Monitor interval, Exit confirm) sits under Min capital. **Save strategy** saves them all, asking first if a running position engine would restart. The multi-sim results page's \u2699 Config button now opens the Composer too.",
-  "min_supported": "0.52.0"
+  "version": "0.53.5",
+  "released": "2026-12-24",
+  "download_url": "https://github.com/dsharma01/ThetaPrime-Dist/releases/download/v0.53.5/ThetaPrime-0.53.5-setup.exe",
+  "release_notes": "**A blocked short re-entry is logged once a day, not every 5 minutes.** A strategy holding its long legs while waiting to sell new shorts, such as **DIB Mon carry**, rechecks its filters on every monitor tick. When a filter such as **Weekday** said no, the Event Log got a new **skip** row every tick. It now gets one per day for each filter. The long legs are still monitored on every tick.",
+  "min_supported": "0.53.5"
 }
