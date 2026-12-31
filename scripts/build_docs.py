@@ -41,9 +41,11 @@ PAGES = [
     ("brokers/kite.md", "brokers/kite.html", "Kite (Zerodha) Setup", "Brokers"),
     ("brokers/breeze.md", "brokers/breeze.html", "Breeze (ICICI Direct) Setup", "Brokers"),
     ("brokers/dhan.md", "brokers/dhan.html", "Dhan Setup", "Brokers"),
+    ("brokers/upstox.md", "brokers/upstox.html", "Upstox Setup (Beta)", "Brokers"),
     ("strategy-composer.md", "strategy-composer.html", "Strategy Composer Guide", "Building Strategies"),
     ("composer-strategy-examples.md", "composer-strategy-examples.html", "Composer Strategy Examples", "Building Strategies"),
     ("strategy-usage.md", "strategy-usage.html", "Strategy Configuration & Usage", "Operations"),
+    ("how-orders-work.md", "how-orders-work.html", "How Your Orders Work", "Operations"),
     ("order-lifecycle.md", "order-lifecycle.html", "Order Placement & Failure Recovery", "Operations"),
     ("is-it-running.md", "is-it-running.html", "Is ThetaPrime Running?", "Operations"),
     ("option-scanner.md", "option-scanner.html", "Option Scanner", "Operations"),
@@ -53,7 +55,7 @@ PAGES = [
     ("security.md", "security.html", "Security", "Security & Licensing"),
     ("licensing.md", "licensing.html", "License & Activation", "Security & Licensing"),
 ]
-IMAGES = ["images/strategy-composer-layout.svg", "images/strategy-composer-save.svg"]
+IMAGES = ["images/strategy-composer-layout.svg", "images/strategy-composer-save.svg", "images/order-path.svg"]
 
 DOC_CSS = """
 .doc-page{padding-block:clamp(2.5rem,5vw,4rem);max-width:52rem;margin-inline:auto;}
