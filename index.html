@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- content-synced-through: v0.45.4 (2026-09-26) -- see .claude/skills/update-website (Kiteconnect repo) Part B before editing feature copy -->
+<!-- content-synced-through: v0.53.8 (2027-01-02) -- see .claude/skills/update-website (Kiteconnect repo) Part B before editing feature copy -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="ThetaPrime runs your options-selling strategies — strangles, straddles, diagonals — on your own Windows PC, across NIFTY, BankNifty, FinNifty, and F&#38;O stocks. Discipline built into every step, live monitoring you can always see.">
@@ -359,9 +359,9 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
   <section class="hero wrap">
     <div class="hero-grid">
       <div>
-        <span class="eyebrow">Windows desktop · Kite + Breeze + Dhan · Self-hosted</span>
+        <span class="eyebrow">Windows desktop · Kite + Breeze + Dhan + Upstox (beta) · Self-hosted</span>
         <h1>Time decays.<br>Discipline shouldn't.</h1>
-        <p class="lede">ThetaPrime runs your options-selling strategies — strangles, straddles, diagonals — across NIFTY, BankNifty, FinNifty, and F&amp;O stocks, on your own Windows PC, with the safety rails a manual trader always means to build and rarely finishes. Connects directly to Zerodha Kite, ICICI Breeze, and Dhan. No cloud account, no code required to build a strategy.</p>
+        <p class="lede">ThetaPrime runs your options-selling strategies — strangles, straddles, diagonals — across NIFTY, BankNifty, FinNifty, SENSEX, and F&amp;O stocks, on your own Windows PC, with the safety rails a manual trader always means to build and rarely finishes. Connects directly to Zerodha Kite, ICICI Breeze, Dhan, and Upstox (beta). No cloud account, no code required to build a strategy.</p>
         <div class="decay-rule" aria-hidden="true"></div>
         <div class="hero-cta">
           <a class="btn btn-primary" href="mailto:license@thetaprime.in?subject=ThetaPrime%20License%20Request">Request a license →</a>
@@ -428,7 +428,7 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
         <h2>Connect, build, go live.</h2>
       </div>
       <div class="steps">
-        <div class="step"><div class="step-num mono">01</div><h3>Connect</h3><p>Log in to Kite, Breeze, or Dhan the way you already do — OAuth right inside the app window, TOTP and all, no separate browser tab. ThetaPrime stores the resulting token, not your password, and a refresh each morning is one click.</p></div>
+        <div class="step"><div class="step-num mono">01</div><h3>Connect</h3><p>Log in to Kite, Breeze, Dhan, or Upstox the way you already do — on the broker's own login page, TOTP and all. ThetaPrime stores the resulting token, not your password, and a refresh each morning is one click.</p></div>
         <div class="step"><div class="step-num mono">02</div><h3>Build</h3><p>Click blocks together in the Composer — structure, strikes, exits, sizing. The spec preview validates every parameter as you go, and a payoff diagram with one-click AI review helps you sanity-check the shape before you save.</p></div>
         <div class="step"><div class="step-num mono">03</div><h3>Go live</h3><p>Every strategy starts in Paper. Switching it to Real is the only gate for live trading — one deliberate toggle, with a confirmation showing today's P&amp;L before it takes effect. A separate Automation switch controls whether it runs on schedule at all, so pausing a strategy never means quietly forgetting its mode.</p></div>
       </div>
@@ -447,18 +447,19 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
             <li><b>Validates as you build</b> — every parameter checked against its allowed range before you can save.</li>
             <li><b>Payoff diagram + Ask AI</b> — see max profit/loss, breakevens, probability of profit, net Delta/Gamma/Theta/Vega, and a P&amp;L what-if at spot ±1/2/3%, then hand the structure to your own ChatGPT, Claude, Perplexity, or Gemini for a second opinion. No API key stored.</li>
             <li><b>Edit in place</b> — reopen any composed strategy pre-filled, tune it, save over it.</li>
-            <li><b>Reorder blocks</b> — move any block up or down within its slot without rebuilding the strategy.</li>
-            <li><b>Runs on NIFTY, BankNifty, FinNifty, or any F&amp;O stock</b> — strike ladders and lot sizes resolve from the exchange's live instrument list, not a hardcoded table that goes stale.</li>
+            <li><b>Futures legs</b> — add a future to a composed strategy. A futures leg has unlimited loss, so paper-test it first.</li>
+          <li><b>Reorder blocks</b> — move any block up or down within its slot without rebuilding the strategy.</li>
+            <li><b>Runs on NIFTY, BankNifty, FinNifty, SENSEX, or any F&amp;O stock</b> — strike ladders and lot sizes resolve from the exchange's live instrument list, not a hardcoded table that goes stale.</li>
             <li><b>Diagonal/Calendar legs roll independently</b> — the short leg re-sells itself each time it closes, and the long hedge leg can roll on its own delta-drift trigger, so one side parking doesn't leave the other sitting idle.</li>
           </ul>
         </div>
         <div class="block-panel">
           <div class="block-group"><h4>Structures</h4><div class="chip-row"><span class="chip">Short strangle</span><span class="chip">Short straddle</span><span class="chip">Long strangle</span><span class="chip">Long straddle</span><span class="chip">Iron condor</span><span class="chip">Iron butterfly</span><span class="chip">Diagonal</span><span class="chip">Vertical spread</span><span class="chip">Calendar spread</span><span class="chip">Single-leg</span></div></div>
-          <div class="block-group"><h4>Leg selectors</h4><div class="chip-row"><span class="chip">OTM %</span><span class="chip">ATM</span><span class="chip">Premium target</span><span class="chip">Delta target</span><span class="chip">Delta OTM</span></div></div>
+          <div class="block-group"><h4>Leg selectors</h4><div class="chip-row"><span class="chip">OTM %</span><span class="chip">ATM</span><span class="chip">Premium target</span><span class="chip">Delta target</span><span class="chip">Delta OTM</span><span class="chip">Fibonacci pivot</span></div></div>
           <div class="block-group"><h4>Expiry</h4><div class="chip-row"><span class="chip">Next weekly</span><span class="chip">Monthly</span></div></div>
-          <div class="block-group"><h4>Exits</h4><div class="chip-row"><span class="chip">Profit target</span><span class="chip">Profit target (% premium)</span><span class="chip">Stop loss</span><span class="chip">Stop loss (% premium)</span><span class="chip">Delta stop</span><span class="chip">Volatility stop</span><span class="chip">Trailing stop</span><span class="chip">Per-leg stop</span><span class="chip">Per-leg price stop</span><span class="chip">Time-locked profit</span><span class="chip">Soft exit</span><span class="chip">Carry position</span><span class="chip">Long leg exit</span><span class="chip">EOD</span></div></div>
+          <div class="block-group"><h4>Exits</h4><div class="chip-row"><span class="chip">Profit target</span><span class="chip">Profit target (% premium)</span><span class="chip">Stop loss</span><span class="chip">Stop loss (% premium)</span><span class="chip">Delta stop</span><span class="chip">Volatility stop</span><span class="chip">Trailing stop</span><span class="chip">Per-leg stop</span><span class="chip">Per-leg price stop</span><span class="chip">Time-locked profit</span><span class="chip">Soft exit</span><span class="chip">Carry position</span><span class="chip">Long leg exit</span><span class="chip">Strike touch stop</span><span class="chip">Premium decay</span><span class="chip">EOD</span></div></div>
           <div class="block-group"><h4>Adjustments</h4><div class="chip-row"><span class="chip">Roll a leg</span></div></div>
-          <div class="block-group"><h4>Filters</h4><div class="chip-row"><span class="chip">Time window</span><span class="chip">VIX skip</span><span class="chip">VIX floor</span><span class="chip">VIX + gap skip</span><span class="chip">Gap skip</span></div></div>
+          <div class="block-group"><h4>Filters</h4><div class="chip-row"><span class="chip">Time window</span><span class="chip">VIX skip</span><span class="chip">VIX floor</span><span class="chip">VIX + gap skip</span><span class="chip">Gap skip</span><span class="chip">Weekday</span></div></div>
           <div class="block-group"><h4>Sizing</h4><div class="chip-row"><span class="chip">Fixed lots</span><span class="chip">Capital %</span></div></div>
           <div class="block-group"><h4>Re-entry</h4><div class="chip-row"><span class="chip">Directional re-entry</span></div></div>
         </div>
@@ -498,7 +499,7 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
             <li><b>Flow (OI Analysis)</b> — every strike tagged Strong/Moderate Buildup, Short Covering, Long Unwinding, or Weak/Mixed from price + OI direction combined, plus PCR (OI) for the whole chain.</li>
             <li><b>Unusual Activity score</b> — a 0-100 score from volume turnover, fresh OI, and buildup strength flags strikes EXTREME/HIGH/NOTABLE, plus a same-day flag once volume reaches 50% of open interest.</li>
             <li><b>Chain context, not just rows</b> — ATM IV and 1σ expected move, put/call skew, PCR, OI walls, max pain, plus a futures cross-check with buildup label and an IV term view across the next 4 expiries. Wide bid-ask quotes are down-flagged so an illiquid strike can't score EXTREME.</li>
-            <li><b>Any connected broker</b> — Kite, Breeze, or Dhan, switchable mid-scan; instruments, spot, OI, and LTPs all come from the one you pick.</li>
+            <li><b>Any connected broker</b> — Kite, Breeze, Dhan, or Upstox (beta), switchable mid-scan; instruments, spot, OI, and LTPs all come from the one you pick.</li>
             <li><b>Ask AI</b> — hand the scan straight to your own ChatGPT, Claude, Perplexity, Gemini, or Copilot for a second read on notable strikes. No API key stored.</li>
             <li><b>Runs in the background</b> — scans and Flow auto-refresh keep going while you visit other pages, with a Stop button and a top-bar status badge. Opt in to Record history and ThetaPrime snapshots the chain every 5 minutes through market hours, even with the page closed. CSV export on any scan.</li>
           </ul>
@@ -537,8 +538,9 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
         <div class="feature-card"><span class="tag">Reconciliation</span><h3>Orphan detection</h3><p>Every five minutes during market hours, and at startup, ThetaPrime diffs your broker's live positions against its own trade state. A crash or a manual square-off shows up as a red badge, not a surprise next week.</p></div>
         <div class="feature-card"><span class="tag">Bookkeeping</span><h3>Fix state, never place an order</h3><p>Manual Entry and Edit Trade State correct ThetaPrime's own record when a fill happened outside automation — never a backdoor for placing or closing a position, and every edit is checked against the broker and logged.</p></div>
         <div class="feature-card"><span class="tag">Auth</span><h3>Expired login, no live orders</h3><p>No fresh broker token, no live trading — full stop. Paper trading and backtests keep running regardless, so a stale login degrades gracefully instead of silently.</p></div>
-        <div class="feature-card"><span class="tag">Login check</span><h3>Broker API validated on login</h3><p>Every Kite, Breeze, or Dhan token is checked against the exact read-only endpoints strategies depend on, the moment you log in. A broken or changed broker API fails at Auth, not mid-strategy at 9:20am.</p></div>
+        <div class="feature-card"><span class="tag">Login check</span><h3>Broker API validated on login</h3><p>Every Kite, Breeze, Dhan, or Upstox token is checked against the exact read-only endpoints strategies depend on, the moment you log in. A broken or changed broker API fails at Auth, not mid-strategy at 9:20am.</p></div>
         <div class="feature-card"><span class="tag">Execution</span><h3>Fill confirmation, not assumption</h3><p>A real order isn't done until the broker confirms the fill. An unconfirmed or partial entry rolls back — but only after cross-checking the broker's actual positions first, so a leg mis-reported as rejected during a fill-confirmation race isn't unwound by accident. If your broker doesn't answer, ThetaPrime looks for the order before sending anything again. A close that never confirms is flagged, blocks new entries, and is retried up to ten times a day before it asks for you. <a href="docs/how-orders-work.html">How your orders work, broker by broker</a></p></div>
+        <div class="feature-card"><span class="tag">Backstop</span><h3>Checks before, stops behind</h3><p>On Kite and Upstox, an entry your account can't fund is stopped before the first order is sent. On Kite and Breeze you can also switch on backup stop orders that rest at the broker for each short option leg. They are off by default, and a sharp move can jump them.</p></div>
         <div class="feature-card"><span class="tag">Manual takeover</span><h3>Close one leg, autopilot handles the rest</h3><p>Close a single leg outside automation and ThetaPrime pauses just that strategy — a ✋ MANUAL badge marks it and every automated entry, exit, and adjustment stands down until you close what's left. No re-enable step: the moment every leg is closed, autopilot resumes on its own.</p></div>
       </div>
     </div>
@@ -590,7 +592,7 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
         <div class="feature-card"><span class="tag">Live P&amp;L</span><h3>Per-leg, not a static ticket</h3><p>Trade Status shows live P&amp;L for every leg, priced off the broker's current LTP and refreshing automatically every 30 seconds while it's open — not a number you have to manually pull.</p></div>
         <div class="feature-card"><span class="tag">Alerts</span><h3>Entries, exits, status — off the dashboard</h3><p>Every entry, exit, and adjustment can push straight to WhatsApp, Telegram, email, or a webhook — no bridge process to babysit, useful mid-meeting, mid-commute, anywhere a screen isn't handy. Windows toast notifications too, right from the tray, while the app window's open.</p></div>
         <div class="feature-card"><span class="tag">Event Log</span><h3>Every action, one searchable trail</h3><p>Login, entry, exit, adjustment, error — every action lands in a filterable log (by category and level) with CSV export, so you can reconstruct exactly what happened and when. A per-trade Timeline stitches one trade's signal, decision, order and fill together.</p></div>
-        <div class="feature-card"><span class="tag">Live status</span><h3>Badges, not a one-time check</h3><p>Broker connection, available margin, and the Nifty LTP sit in the navbar on every page, updating in the background for the whole session — not just at login.</p></div>
+        <div class="feature-card"><span class="tag">Live status</span><h3>Badges, not a one-time check</h3><p>Broker connection, available margin, and the Nifty LTP sit in the navbar on every page, updating in the background for the whole session — not just at login. A portfolio risk badge adds net Delta, Theta, Vega, and live P&amp;L across your real positions.</p></div>
         <div class="feature-card"><span class="tag">AI Assistant</span><h3>Ask Claude Desktop or Cursor, not just the dashboard</h3><p>An MCP server exposes read-only tools — strategy status, positions, P&amp;L, reconciliation health, recent logs — to your AI assistant over local stdio, authenticated with your dashboard password. One opt-in Safety Settings toggle lets it arm a strategy or square off positions too, confirming with you first — same live-order risk as clicking the button yourself. A separate opt-in toggle lets it build and save a new strategy spec straight into Composer (created disabled, in Paper), or edit an existing one — always previewed and confirmed before anything is written. Nothing new leaves your machine.</p></div>
       </div>
     </div>
@@ -600,14 +602,15 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
     <div class="wrap">
       <div class="split">
         <div>
-          <span class="eyebrow">One engine, three brokers</span>
-          <h2 style="margin-top:0.7rem;">Kite, Breeze, and Dhan, side by side.</h2>
+          <span class="eyebrow">One engine, four brokers</span>
+          <h2 style="margin-top:0.7rem;">Kite, Breeze, Dhan, and Upstox, side by side.</h2>
         </div>
         <div>
           <p class="lede">Write or compose a strategy once; run it against any connected broker's live data and order book from the same dashboard. Enable or disable a broker with one switch — no restart.</p>
           <ul class="check-list">
             <li><b>Dhan support</b> — OAuth login with a manual access-token fallback, contract-validated before a token is stored, same as Kite and Breeze.</li>
-            <li><b>Breeze quote batching</b> — option-chain lookups are batched per expiry so delta-target scans stay under ICICI's own rate limit.</li>
+            <li><b>Upstox support (beta)</b> <span>— not yet verified on a live account, so paper-trade it first. <a href="docs/brokers/upstox.html">Upstox setup</a></span></li>
+          <li><b>Breeze quote batching</b> — option-chain lookups are batched per expiry so delta-target scans stay under ICICI's own rate limit.</li>
             <li><b>India VIX sourced correctly</b> — pulled from NSE directly for brokers that don't quote it themselves.</li>
             <li><b>One dashboard, one history</b> — trades, P&amp;L, and reconciliation look identical regardless of which broker filled the order.</li>
           </ul>
@@ -641,7 +644,7 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
       <div class="section-head">
         <span class="eyebrow">License</span>
         <h2>One license. One machine. A year of updates.</h2>
-        <p class="lede">Before you buy: SEBI's API trading rules require a static IP registered with your broker (Kite, Breeze, and Dhan alike). On a dynamic-IP connection, get a static IP from your ISP first.</p>
+        <p class="lede">Before you buy: SEBI's API trading rules require a static IP registered with your broker (Kite, Breeze, Dhan, and Upstox alike). On a dynamic-IP connection, get a static IP from your ISP first.</p>
       </div>
       <div class="license-card">
         <ul class="license-terms">
@@ -671,7 +674,7 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
       <div class="faq">
         <details>
           <summary>Is ThetaPrime a broker or an investment adviser?</summary>
-          <div class="a">No. It's a self-hosted automation tool that places orders through your own Zerodha, ICICI Direct, or Dhan account. You choose the strategies and carry SEBI compliance responsibility; the broker's own API subscription is billed to you directly, separately from ThetaPrime.</div>
+          <div class="a">No. It's a self-hosted automation tool that places orders through your own Zerodha, ICICI Direct, Dhan, or Upstox account. You choose the strategies and carry SEBI compliance responsibility; the broker's own API subscription is billed to you directly, separately from ThetaPrime.</div>
         </details>
         <details>
           <summary>Does my computer need to stay on during the trading day?</summary>
@@ -683,7 +686,7 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
         </details>
         <details>
           <summary>Do I need a static IP address?</summary>
-          <div class="a">Yes. SEBI's API trading rules require a fixed IP address for order placement, which you register with your broker alongside your API credentials. Most ISPs offer a static IP as a paid add-on to a home broadband plan — request one before setting up your Kite, Breeze, or Dhan API app.</div>
+          <div class="a">Yes. SEBI's API trading rules require a fixed IP address for order placement, which you register with your broker alongside your API credentials. Most ISPs offer a static IP as a paid add-on to a home broadband plan — request one before setting up your Kite, Breeze, Dhan, or Upstox API app.</div>
         </details>
         <details>
           <summary>Can I run one license on two computers?</summary>
@@ -723,10 +726,10 @@ footer{border-top:1px solid var(--border);padding-block:2.5rem;}
     </div>
     <p class="foot-legal">ThetaPrime is a trade-automation tool, not a broker, exchange, or investment adviser. Options trading carries substantial risk of loss, including loss beyond the initial premium on short options. You are solely responsible for your trading decisions and for complying with SEBI and exchange regulations. Past paper-trading or backtest performance does not guarantee live results.</p>
     <div class="foot-meta">
-      <span id="site-app-version">ThetaPrime v0.45.4</span><span>·</span>
+      <span id="site-app-version">ThetaPrime v0.53.8</span><span>·</span>
       <span>Windows 10 (1903+) / 11, 64-bit</span><span>·</span>
       <span>4GB RAM minimum</span><span>·</span>
-      <span>Requires a Zerodha Kite Connect, ICICI Direct Breeze, or Dhan API subscription, billed separately</span><span>·</span>
+      <span>Requires a Zerodha Kite Connect, ICICI Direct Breeze, Dhan, or Upstox API access, billed separately</span><span>·</span>
       <a href="https://github.com/dsharma01/ThetaPrime-Dist/releases">Previous versions</a><span>·</span>
       <a href="privacy-policy.html">Privacy Policy</a>
     </div>
